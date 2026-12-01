@@ -16,7 +16,7 @@ todo
 
 ## Antminer S9 Control Board
 
-* [EBAZ4205 (Xilinx XC7Z010CLG400)](https://github.com/xjtuecho/EBAZ4205) ⭐ 822 | 🐛 8 | 🌐 Tcl | 📅 2026-10-22
+* [EBAZ4205 (Xilinx XC7Z010CLG400)](https://github.com/xjtuecho/EBAZ4205) ⭐ 823 | 🐛 8 | 🌐 Tcl | 📅 2026-10-22
 
 ![EBAZ4205 (Xilinx XC7Z010CLG400)](img/EBAZ4205.jpg)
 
@@ -39,7 +39,7 @@ todo
 
 ![Linsn RV901T](img/RV901T.jpg)
 
-* [Colorlight i5](https://github.com/wuxx/Colorlight-FPGA-Projects) ⭐ 377 | 🐛 7 | 🌐 Verilog | 📅 2026-09-15
+* [Colorlight i5](https://github.com/wuxx/Colorlight-FPGA-Projects) ⭐ 378 | 🐛 7 | 🌐 Verilog | 📅 2026-09-15
 
 ![Colorlight i5](img/Colorlight-i5.jpg)
 
@@ -114,4 +114,4 @@ Follow this root-repo for lastest updates: <https://github.com/iDoka/awesome-fpg
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
